@@ -1,0 +1,15 @@
+# AionUi Designer adapter contract — local candidate, not published
+
+Official source pinned at https://github.com/iOfficeAI/AionUi/tree/e108b6b56b1a6eb99a00904878d0582f657b2908 (Apache-2.0, existing repository notice). Exact reviewed source:
+- readme.md blob 1e31587438425666af2ef7b7d11ef12ebd8455bd: external agents via ACP, team Leader/Teammate mailbox/task board, shared directory and individual permission confirmations; built-in agent and assistants/skills depend on AionCore model/runtime, plus credentialed provider or local model.
+- package.json blob e0f58b5fa9c7a9a842f112b2dd998232077414ea: version 2.2.2; WebUI script and ACP SDK dependency. This is a GUI/agent host, not a verified standalone Designer API.
+- scripts/webui.ts blob 468242c75d0e5e9d1aab0cf7913afe9ddd024960: CLI launches separate web host and resolves an aioncore backend executable; independent data directory, remote-mode options. Not run.
+- packages/web-host/package.json blob 33bd057b9af226bd41790138c08d34f82bb0acec: private internal package, backend reverse proxy and static UI.
+- packages/web-host/src/index.ts blob a56ef6e46e6ff299c0944ac49ee0b90c1ee2de9f: startWebHost spawns or connects to backend, serves static UI, returns lifecycle handle. No task-level Designer submission API established by these sources.
+- packages/desktop/electron.vite.config.ts blob de31cae4eedf54f3bb946f6df030e71adb69bf6b: build has subprocess/MCP build and optional telemetry-related configuration; no execution or install.
+
+AionUi's documented ACP integration is oriented toward connecting agent clients inside AionUi, not a verified public API that lets Council submit external Designer tasks. AionCore is separate and no matching backend build, protocol version, local model, output-code export, or safety isolation is verified here. Do not infer transport endpoints or launch a provider, remote UI, CLI, tool or build. Do not copy existing credentials, setup or private data.
+
+Smallest safe implementation is a local **contract only**, not AionUi-specific transport. Adapter defaults to disabled; only explicit mock mode in the fictional designer-synthetic project is supported. Exact existing read-only Designer lease and registered opaque refs required. Fixed fictional brief, acceptance checklist and deterministic mock hash/result. No dispatch, source import, provider request, task status write, simulated runtime success or QA claim; checks explicitly not_run. In a later separately approved local runtime, establish the exact pinned AionCore protocol contract, independent egress/filesystem isolation and supported no-cost model, then map bounded project IDs/opaque refs/acceptance across the protocol. Real artifact export and independent QA must be verified before attaching to actual project data. The current local mock result is never auto-submitted or accepted as external tool output.
+
+Tests: python3 -m unittest discover -s council/tests -q. No external/runtime call. The reviewed public Council base remains unchanged.

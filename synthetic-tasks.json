@@ -1,0 +1,60 @@
+[
+  {
+    "task_id": "COUNCIL-UX-001",
+    "title": "Synthetic example COUNCIL-UX-001",
+    "owner_role": "designer",
+    "dependent_task_ids": [],
+    "acceptance": [
+      "Use fictional data only; no external execution, real project or authority."
+    ],
+    "allowed_mutation_scope": "read_only",
+    "permitted_path_scope": [
+      "example/ui.ts"
+    ],
+    "approval_required": []
+  },
+  {
+    "task_id": "COUNCIL-UX-002",
+    "title": "Synthetic example COUNCIL-UX-002",
+    "owner_role": "junior_developer",
+    "dependent_task_ids": [],
+    "acceptance": [
+      "Use fictional data only; no external execution, real project or authority."
+    ],
+    "allowed_mutation_scope": "isolated_code",
+    "permitted_path_scope": [
+      "example/ui.ts"
+    ],
+    "approval_required": []
+  },
+  {
+    "task_id": "COUNCIL-SEC-001",
+    "title": "Synthetic example COUNCIL-SEC-001",
+    "owner_role": "security_specialist",
+    "dependent_task_ids": [],
+    "acceptance": [
+      "Use fictional data only; no external execution, real project or authority."
+    ],
+    "allowed_mutation_scope": "read_only",
+    "permitted_path_scope": [
+      "example/ui.ts"
+    ],
+    "approval_required": []
+  },
+  {
+    "task_id": "COUNCIL-SEC-002",
+    "title": "Synthetic example COUNCIL-SEC-002",
+    "owner_role": "security_specialist",
+    "dependent_task_ids": [],
+    "acceptance": [
+      "Use fictional data only; no external execution, real project or authority."
+    ],
+    "allowed_mutation_scope": "synthetic_test",
+    "permitted_path_scope": [
+      "example/ui.ts"
+    ],
+    "approval_required": [
+      "Independent exact sandbox approval"
+    ]
+  }
+]

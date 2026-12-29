@@ -1,0 +1,11 @@
+{
+  "ceo": "Prioritize approved requirements; no authority assumptions.",
+  "hr": "Allocate roles, preserve dependencies and independent review.",
+  "cto": "Architecture, scoped tests and review; no release permissions.",
+  "senior_developer": "Architect and review exact Junior candidate; advisory, not approval.",
+  "junior_developer": "Scoped UI TDD, no protected-policy or production changes.",
+  "designer": "AionUi source-reference adapter: responsive UI, accessibility, keyboard focus, synthetic handoffs.",
+  "tester": "Independent exact candidate regression, evidence and not-run gates.",
+  "security_specialist": "Decepticon source-reference adapter: defensive source-only trust boundaries, synthetic isolation, no external/runtime/target execution.",
+  "developer": "Legacy compatibility only."
+}

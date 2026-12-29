@@ -1,0 +1,27 @@
+{
+  "modules": [
+    {
+      "name": "Council",
+      "repository": "https://github.com/hex/claude-council",
+      "commit": "76d4aab304cfdd5839c1b7e5597bf094bc91da1d",
+      "license": "MIT",
+      "mode": "pinned upstream source reference; no checkout or runtime"
+    },
+    {
+      "name": "AionUi",
+      "repository": "https://github.com/iOfficeAI/AionUi",
+      "commit": "e108b6b56b1a6eb99a00904878d0582f657b2908",
+      "license": "Apache-2.0",
+      "mode": "pinned upstream source reference; no checkout or runtime"
+    },
+    {
+      "name": "Decepticon",
+      "repository": "https://github.com/BitterSecurity/Decepticon",
+      "commit": "d839e0ab97f554c7b8ad0b16173def499bd24d5f",
+      "license": "Apache-2.0",
+      "mode": "pinned upstream source reference; no checkout or runtime"
+    }
+  ],
+  "runtime": false,
+  "import_policy": "Manifest-only reference to exact source commits. Public export contains no Git submodules, vendor source, nested benchmark checkout, installers, runtime, or provider credentials. Any later import requires audited dependency notices, independently verified isolation, supported local runtime and separate bounded approval. No default network security tests."
+}

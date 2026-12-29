@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Council — Project Board</title><link rel="stylesheet" href="/board.css"><script defer src="/board.js"></script></head>
+<body><header><span>VEDZORA / COUNCIL</span><h1>Project board</h1><p>Local-only · Synthetic fixture · External runtime disabled</p></header>
+<main><section class="entry"><label for="token">Local access token</label><input id="token" type="password" autocomplete="off"><button id="connect" type="button">Connect</button><p id="announcement" role="status" aria-live="polite">Enter the locally stored token.</p></section>
+<div id="board" hidden><section><h2 id="project"></h2><p>Optional specialists can be enabled or disabled for this project. Existing leases and approvals remain unchanged.</p><div id="roles" class="grid"></div></section><section><h2>Tasks and review gates</h2><div id="tasks" class="grid"></div></section><section><h2>Recorded handoffs</h2><p>Opaque artifact references only. No agent dispatch occurs.</p><div id="handoffs"></div></section></div></main></body></html>
